@@ -6,4 +6,10 @@
 * **άγγελος** αλλά και **συγγνώμη** (χωρισμός όμοιων συμφώνων)
 
 
+[Σύστημα](http://www.aclweb.org/anthology/J97-3001) βασισμένο σε κανόνες για τα Ελληνικά (χρησιμοποιείται στο MS Office)
+[Τεκμηρίωση](ftp://ftp.dante.de/ctan%3A/language/hyphenation/elhyphen/modern.pdf) των Ελληνικών κανόνων για υφένωση στο TeX, του Δημήτρη Φιλίππου
+[Τεκμηρίωση](http://hunspell.sourceforge.net/tb87nemeth.pdf) του αλγορίθμου υφένωσης του hunspell (που χρησιμοποιεί το Libreoffice)
+[Tutorial](ftp://ftp.tex.ac.uk/tex-archive/info/patgen2/patgen2.pdf) για το Patgen2 (γεννήτρια μοτίβων υφένωσης του LaTeX) από το Γιάννη Χαραλάμπους
+[Τεκμηρίωση](http://mirrors.ibiblio.org/CTAN/language/hyph-utf8/doc/generic/hyph-utf8/hyphenation.pdf) του πακέτου hyph-utf8 του TeX που περιέχει πλέον τα μοτίβα υφένωσης όλων των γλωσσών σε utf-8.
+[Σύστημα](http://arxiv.org/pdf/cs/0408059) της Neurosoft
 
