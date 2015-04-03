@@ -55,5 +55,7 @@ proofreading (LanguageTool, AfterTheDeadline, LightProof, LinkGrammar, Voikko)
 
 [Σελίδα](http://wiki.languagetool.org/press) με δημοσιεύσεις σχετικές με το LanguageTool
 
+Άλλη μια [δημοσίευση](http://www.statmt.org/wmt14/pdf/W14-3337.pdf) που χρησιμοποιεί μεταξύ άλλων και το languagetool για την αξιολόγηση της ποιότητας της μηχανικής μετάφρασης.
+
 
 
